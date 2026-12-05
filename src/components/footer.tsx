@@ -1,11 +1,11 @@
 
 'use client';
-import { Facebook, Instagram, Mail, Phone } from 'lucide-react';
+import { Facebook, Instagram, Mail, Phone, Star } from 'lucide-react';
 import EmailLink from './email-link';
 import Image from 'next/image';
 import { event, trackCallClick, trackWhatsAppClick } from '@/lib/events';
 import { useLocale } from '@/components/locale-provider';
-import { getWhatsAppUrl, CALL_NUMBER, DISPLAY_PHONE_NUMBER } from '@/lib/contact-links';
+import { getWhatsAppUrl, CALL_NUMBER, DISPLAY_PHONE_NUMBER, GOOGLE_REVIEW_URL } from '@/lib/contact-links';
 import { isMalayalam } from '@/lib/locale';
 
 export default function Footer() {
@@ -166,6 +166,10 @@ export default function Footer() {
               <a href="https://www.facebook.com/jaqilinmua" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center md:justify-start gap-2 text-sm text-foreground/80 hover:text-primary transition-colors" onClick={() => handleEvent('click_facebook', 'Footer')}>
                 <Facebook size={16} />
                 <span>/jaqilinmua</span>
+              </a>
+              <a href={GOOGLE_REVIEW_URL} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center md:justify-start gap-2 text-sm text-foreground/80 hover:text-primary transition-colors" onClick={() => handleEvent('click_google_review', 'Footer')}>
+                <Star size={16} />
+                <span>{inMalayalam ? "Google-ൽ റിവ്യൂ ഇടാം" : "Review us on Google"}</span>
               </a>
             </div>
           </div>

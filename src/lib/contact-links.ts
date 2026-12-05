@@ -40,3 +40,6 @@ export function getWhatsAppUrl(locale: Locale, options?: WhatsAppMessageOptions)
 export function getPhoneTelUrl(): string {
   return `tel:${CALL_NUMBER}`;
 }
+
+/** Opens the "write a review" dialog on Jaqilin Makeover's Google Business Profile. */
+export const GOOGLE_REVIEW_URL = "https://g.page/r/CcbK8FZBpXjhEBM/review";

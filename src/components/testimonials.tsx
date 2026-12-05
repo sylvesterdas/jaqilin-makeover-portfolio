@@ -5,6 +5,8 @@ import { isMalayalam } from "@/lib/locale";
 import { Star, Award, ShieldCheck, Heart } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import WhatsAppCta from "@/components/whatsapp-cta";
+import { GOOGLE_REVIEW_URL } from "@/lib/contact-links";
+import { event } from "@/lib/events";
 
 export default function Testimonials() {
   const { locale } = useLocale();
@@ -99,6 +101,21 @@ export default function Testimonials() {
             </Card>
           ))}
         </div>
+
+        {/* Past clients: send them to the Google Business Profile review form */}
+        <p className="mt-6 text-center text-sm text-foreground/70">
+          {inMalayalam ? "ഞങ്ങളുടെ കൂടെ മേക്കപ്പ് ചെയ്തിട്ടുണ്ടോ?" : "Had your makeup done with us?"}{" "}
+          <a
+            href={GOOGLE_REVIEW_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 font-semibold text-primary underline-offset-4 hover:underline"
+            onClick={() => event({ action: "click_google_review", category: "engagement", label: "Testimonials", value: 1 })}
+          >
+            <Star className="h-4 w-4 fill-current" />
+            {inMalayalam ? "Google-ൽ റിവ്യൂ ഇടാം" : "Leave a Google review"}
+          </a>
+        </p>
 
         {/* Trust Badges Row */}
         <div className="mt-12 sm:mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto text-center">
