@@ -21,12 +21,12 @@ export default function Testimonials() {
       rating: 5,
     },
     {
-      name: inMalayalam ? "മരിയ തോമസ്" : "Maria Thomas",
-      functionType: inMalayalam ? "ക്രിസ്ത്യൻ ബ്രൈഡൽ മേക്കപ്പ്" : "Christian Bridal Makeover",
-      location: inMalayalam ? "നെയ്യാറ്റിൻകര" : "Neyyattinkara",
+      name: inMalayalam ? "അതുല്യ രാജ്" : "Atulya Raj",
+      functionType: inMalayalam ? "ഹിന്ദു റിസപ്ഷൻ ലുക്ക്" : "Hindu Reception Look",
+      location: inMalayalam ? "ലോ കോളേജ്" : "Law College",
       comment: inMalayalam
-        ? "വെഡിങ് സാരിയും വെയിലും സെറ്റ് ചെയ്ത രീതി വളരെ മനോഹരമായിരുന്നു. കൃത്യസമയത്ത് വേദിയിൽ എത്തി എല്ലാം വളരെ ശാന്തമായി ചെയ്തു തന്നു. വീട്ടുകാർക്കും ഫ്രണ്ട്സിനും ഒരുപാട് ഇഷ്ടമായി!"
-        : "She styled my bridal saree, veil, and hair so gracefully! Arrived right on time at the venue and made the entire morning calm and stress-free. Received so many compliments from my family.",
+        ? "Thank you so much! റിസപ്ഷന് വന്നവരെല്ലാം മേക്കപ്പിനെ കുറിച്ച് നല്ല അഭിപ്രായമാണ് പറഞ്ഞത്. മേക്കപ്പ് നന്നായി last ചെയ്യുകയും ചെയ്തു."
+        : "Thank you so much! Everyone who came to the reception had such lovely things to say about my look. It lasted really well too.",
       rating: 5,
     },
     {
