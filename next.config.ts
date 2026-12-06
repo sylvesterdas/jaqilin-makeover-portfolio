@@ -33,6 +33,13 @@ const nextConfig: NextConfig = {
         source: '/contact',
         destination: '/connect',
       },
+      // The card QR encodes HTTPS://JAQILINMAKEOVER.COM/QR in capitals (smaller,
+      // easier-to-scan QR). Rewrite, not redirect: Next matches sources
+      // case-insensitively, so a /QR -> /qr redirect would loop on /qr.
+      {
+        source: '/QR',
+        destination: '/qr',
+      },
     ]
   },
 };

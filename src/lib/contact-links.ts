@@ -43,3 +43,16 @@ export function getPhoneTelUrl(): string {
 
 /** Opens the "write a review" dialog on Jaqilin Makeover's Google Business Profile. */
 export const GOOGLE_REVIEW_URL = "https://g.page/r/CcbK8FZBpXjhEBM/review";
+
+/** UPI ID linked to Jaqilin's phone number (PhonePe / @ybl). */
+export const UPI_ID = "7356483404@ybl";
+export const UPI_PAYEE_NAME = "Jaqilin Makeover";
+
+/**
+ * Opens the customer's UPI app (GPay, PhonePe, Paytm...) with the payee filled
+ * in. No amount: the customer types it, since every job is priced differently.
+ */
+export function getUpiPaymentUrl(): string {
+  // Keep "@" literal in pa: some UPI apps don't decode %40.
+  return `upi://pay?pa=${UPI_ID}&pn=${encodeURIComponent(UPI_PAYEE_NAME)}&cu=INR`;
+}
